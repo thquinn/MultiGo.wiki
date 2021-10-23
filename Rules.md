@@ -34,7 +34,7 @@ Remember: though alliances are powerful tools, **only one player can win.**
 
 ## Other Stuff
 * There's no ko rule, at least not one that's enforced. If it comes up, it must be handled ad hoc.
-* There's no komi. Going later in the turn order is definitely a disadvantage, especially if you're fifth or later and don't get a chance at a corner. I'll figure this out in later versions.
+* There's no komi. Going later in the turn order is definitely a disadvantage, especially if you're fifth or later and don't get a chance at a corner.
 * Suiciding your groups is not allowed.
 * You may pass instead of playing a stone or requesting an alliance.
 * End-game scoring isn't automatic. Like ko, players will have to figure it out as they go.
