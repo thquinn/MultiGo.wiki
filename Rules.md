@@ -1,4 +1,4 @@
-**These rules are accurate for versions since the last rules change. (v0.02+)**
+**These rules are accurate for versions since the last rules change. (v0.03+)**
 
 ![1](https://user-images.githubusercontent.com/1022438/78632498-27a34000-786d-11ea-8290-cba1cb9d3f3c.png)
 
