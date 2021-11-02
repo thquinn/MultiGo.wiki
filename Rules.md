@@ -24,7 +24,7 @@ Adjacent stones of allied players are displayed with white diamonds between them
 
 ![5](https://user-images.githubusercontent.com/1022438/78634556-35a78f80-7872-11ea-8188-6c363f9aec4b.png)
 
-Note that just because Player 1 is allied with Player 2, and Player 2 is allied with Player 3, that doesn't mean Player 1 is allied with Player 3. The actual alliances can easily benefit them indirectly, by forming a big group using P2's stones as a bridge, but either of them can still surround and capture each other's solo groups.
+Note that just because Player 1 is allied with Player 2, and Player 2 is allied with Player 3, that doesn't mean Player 1 is allied with Player 3. The actual alliances can benefit them indirectly, by forming a big group using P2's stones as a bridge, but either of them can still surround and capture each other's solo groups.
 
 Remember: though alliances are powerful tools, **only one player can win.**
 
